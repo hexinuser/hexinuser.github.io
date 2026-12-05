@@ -33,8 +33,7 @@ Lecture
 
 ## Contacts
 
-- Mailing address:  
-  Room 2B-303, School of Science  
-  Xihua University, Chengdu, 610039, Sichuan, China.
+- Mailing address:
+   School of Science, Xihua University, Chengdu, 610039, Sichuan, China.
 
 - E-mail: hexinuser@163.com; hexinuser@xhu.edu.cn.
