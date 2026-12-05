@@ -1,6 +1,8 @@
 # Xin He - Publications
 
-[Google Scholar](https://scholar.google.com/citations?user=TAvM2KMAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Xin-He-70)
+[Google Scholar](https://scholar.google.com/citations?user=TAvM2KMAAAAJ) 
+
+[ResearchGate](https://www.researchgate.net/profile/Xin-He-70)
 
 ## Preprints
 
@@ -24,7 +26,7 @@
 
 - H.L. Li, **X. He**, Y.B. Xiao. [Accelerated Primal-Dual Method with Correction Term for Linearly Constrained Composite Convex Programming](https://doi.org/10.1007/s10915-026-03520-4). *Journal of Scientific Computing*, 110(1): 10, 2027.
 
-- **X. He**, Y.P. Fang. Nesterov acceleration for strongly convex-strongly concave bilinear saddle point problems: discrete and continuous-time approaches. *Automatica*, 195: 113322, 2027. [arXiv:2509.08258](https://arxiv.org/abs/2509.08258).
+- **X. He**, Y.P. Fang. [Nesterov acceleration for strongly convex-strongly concave bilinear saddle point problems: discrete and continuous-time approaches](https://doi.org/10.1016/j.automatica.2026.113322). *Automatica*, 195: 113322, 2027. 
 
 - **X. He**, Y.P. Fang. [From inertial dynamics with implicit Hessian damping to accelerated forward-backward algorithms](https://doi.org/10.1016/j.cnsns.2026.110972). *Communications in Nonlinear Science and Numerical Simulation*, 164: 110972, 2027.
 
