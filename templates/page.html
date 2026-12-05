@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <link rel="stylesheet" href="jemdoc.css">
+  <link rel="stylesheet" href="site.css">
+  <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] },
+      TeX: { equationNumbers: { autoNumber: 'AMS' } }
+    });
+  </script>
+  <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML"></script>
+</head>
+<body class="page-{{PAGE}}">
+  <a class="skip-link" href="#layout-content">Skip to content</a>
+  <div id="tlayout" class="site-layout">
+    <aside id="layout-menu">
+      <nav aria-label="Main navigation">{{MENU}}</nav>
+    </aside>
+    <main id="layout-content" tabindex="-1">
+      <div id="toptitle"><h1 id="page-title">{{TITLE}}</h1></div>
+      <div class="page-body">{{CONTENT}}</div>
+    </main>
+  </div>
+</body>
+</html>

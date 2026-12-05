@@ -1,0 +1,17 @@
+# 左侧菜单：不缩进的行是分组，缩进的行是选项。
+# 新建 content/Teaching.md 后，增加一行 Teaching [Teaching.html] 即可。
+# 改名只改方括号前面的文字；调整顺序直接移动整行。
+
+Homepage
+    Home [index.html]
+
+Research
+    Publications [Publications.html]
+    Grants [Grants.html]
+#    Talks [Talks.html]
+
+# Teaching
+#    Courses [Teaching.html]
+
+# More
+#    Google Scholar [https://scholar.google.com/citations?user=TAvM2KMAAAAJ]

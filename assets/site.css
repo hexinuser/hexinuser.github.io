@@ -1,0 +1,46 @@
+/* 保留原主页字体和配色，补充移动设备布局。 */
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body { padding-bottom: 0; color: #202020; line-height: 1.5; }
+.site-layout { display: grid; grid-template-columns: 184px minmax(0, 1fr); min-height: 100vh; }
+#layout-menu { width: auto; padding: 16px 14px 32px; white-space: normal; }
+#layout-menu .menu-category { font-size: 1rem; line-height: 1.5; }
+#layout-menu .menu-item { padding: 0; text-indent: 0; }
+#layout-menu a { display: block; margin: 0; padding: 6px 8px; line-height: 1.45; overflow-wrap: anywhere; }
+#layout-menu a.current:link, #layout-menu a.current:visited { background: #e9eef5; border: 0; font-weight: bold; }
+#layout-content { min-width: 0; width: auto; padding: 18px 32px 48px; overflow-wrap: anywhere; }
+.page-body, #toptitle { max-width: 1150px; }
+#toptitle { margin-bottom: 1.25em; }
+h1, h2, h3 { line-height: 1.25; }
+p { line-height: 1.5; }
+li { margin-bottom: 0.7em; line-height: 1.5; }
+li > p { line-height: inherit; }
+img { max-width: 100%; height: auto; }
+pre { padding: 14px; overflow-x: auto; background: #f6f6f6; }
+code { font-size: 0.9em; }
+table { max-width: 100%; }
+a:focus-visible { outline: 2px solid #224b8d; outline-offset: 3px; }
+.skip-link { position: fixed; left: 10px; top: -100px; background: white; padding: 10px; z-index: 10; }
+.skip-link:focus { top: 10px; }
+.page-index .page-body > p:first-child { float: left; margin: 0 24px 18px 0; }
+.page-index .page-body > p:first-child img { width: 160px; height: 193px; object-fit: cover; }
+.page-index .page-body > p:nth-child(2) { min-height: 193px; padding-top: 22px; }
+.page-index .page-body > h2 { clear: both; }
+@media (max-width: 680px) {
+  body { font-size: 17px; }
+  .site-layout { display: block; }
+  #layout-menu { border: 0; border-bottom: 1px solid #ddd; padding: 8px 18px 14px; }
+  #layout-menu nav { display: flex; gap: 14px 24px; flex-wrap: wrap; }
+  .menu-group { min-width: 120px; }
+  #layout-menu .menu-category { margin-top: 0; }
+  #layout-menu a { padding: 5px 6px; }
+  #layout-content { padding: 16px 18px 36px; }
+  .page-index .page-body > p:first-child { float: none; margin-right: 0; }
+  .page-index .page-body > p:nth-child(2) { min-height: 0; padding-top: 0; }
+  #toptitle h1 { font-size: 1.55em; }
+}
+@media print {
+  .site-layout { display: block; }
+  #layout-menu, .skip-link { display: none; }
+  #layout-content { padding: 0; }
+}
